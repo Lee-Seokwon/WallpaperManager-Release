@@ -1,5 +1,47 @@
 # 🖼️ WallpaperManager
 
+> **A Windows desktop slideshow application that lets you naturally rediscover your photo collection and instantly organize unwanted photos on the spot.**
+
+## Motivation
+We take countless photos every day with smartphones and cameras, but due to cloud storage limits or sheer hassle, we often leave them buried in the corners of our hard drives without ever looking back or organizing them. Compiling all those accumulated photos to upload on social media all at once can also feel overwhelming.
+WallpaperManager utilizes the PC desktop background, which we encounter most frequently.
+It changes your background images from a designated folder at regular intervals, helping you revisit old memories.
+When you spot a photo you dislike or want to discard, **a single shortcut key immediately moves it to the Recycle Bin**, helping you naturally sort and clean up your photo library.
+
+---
+
+## Key Features
+- **Folder-Linked Slideshow**: Periodically updates your desktop wallpaper using a user-designated photo folder, similar to the native Windows background slideshow.
+- **Instant Deletion**: While viewing photos, you can immediately delete the current photo (move it to the Recycle Bin) by pressing the shortcut key **`(Ctrl + Shift + D)`**.
+- **Customization Settings**: Intuitively supports Windows personalization settings such as change intervals, shuffle, and fill/fit options.
+- **Auto-Update**: Automatically detects and updates when a new version is released, ensuring you always stay up to date.
+
+---
+
+## ⌨️ Shortcuts
+- **`Ctrl + Shift + D`**: Instantly deletes the photo currently displayed on your desktop (moves it to the Recycle Bin).
+- Global shortcuts can also be configured via Settings (F5).
+
+---
+
+## Getting Started
+1. Download the latest installer (`WallpaperManager_Setup.exe`) from [the Releases page](https://github.com/사용자계정/WallpaperManager/releases).
+2. Install and launch the application, then set the path to the photo folder you wish to organize.
+3. Enjoy the slideshow and effortlessly clean up unnecessary photos!
+
+---
+
+## Tech Stack & Development Environment
+- **Language**: C++ (C++17 `std::filesystem`)
+- **Platform**: Windows Win32 API / Desktop
+- **Build Tool**: Visual Studio Community
+
+----
+Korean (한국어)
+----
+
+# 🖼️ WallpaperManager
+
 > **쌓여가는 사진들을 자연스럽게 구경하고, 불필요한 사진은 그 자리에서 바로 정리하는 윈도우 데스크톱 슬라이드쇼 프로그램**
 
 ## 개발 의도
