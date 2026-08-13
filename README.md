@@ -1,3 +1,6 @@
+<img width="381" height="258" alt="image" src="https://github.com/user-attachments/assets/4c6d9986-e387-4aef-a9d5-096099e8d411" />
+
+
 # 🖼️ WallpaperManager
 
 > **A Windows desktop slideshow application that lets you naturally rediscover your photo collection and instantly organize unwanted photos on the spot.**
